@@ -84,12 +84,14 @@
 | [0283-move-zeroes](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0922-sort-array-by-parity-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rishi0-405/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/rishi0-405/Leetcode_Problems/tree/master/0058-length-of-last-word) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rishi0-405/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
